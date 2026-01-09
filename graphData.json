@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "label": "Revenue ($)",
+    "type": "Revenue",
+    "data": [500, 700, 600, 800, 900, 750, 820, 870, 900, 950, 980, 1000],
+    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "backgroundColor": "rgba(33, 150, 243, 0.7)",
+    "borderColor": "rgba(33, 150, 243, 1)",
+    "borderWidth": 1
+  },
+  {
+    "id": 2,
+    "label": "Profit ($)",
+    "type": "Profit",
+    "data": [200, 300, 250, 400, 450, 380, 420, 450, 470, 500, 520, 550],
+    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "backgroundColor": "rgba(76, 175, 80, 0.7)",
+    "borderColor": "rgba(76, 175, 80, 1)",
+    "borderWidth": 1
+  },
+  {
+    "id": 3,
+    "label": "Customers",
+    "type": "Customers",
+    "data": [120, 150, 180, 200, 250, 220, 240, 260, 270, 300, 320, 350],
+    "months": ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"],
+    "backgroundColor": "rgba(255, 193, 7, 0.7)",
+    "borderColor": "rgba(255, 193, 7, 1)",
+    "borderWidth": 1
+  }
+]
