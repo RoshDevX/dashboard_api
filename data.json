@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "title": "Budget",
+    "number": "$24K",
+    "percentage": "12%",
+    "iconClass": "fa-solid fa-arrow-up",
+    "text": "Since last month"
+  },
+  {
+    "id": 2,
+    "title": "Total Customers",
+    "number": "1.6K",
+    "percentage": "16%",
+    "iconClass": "fa-solid fa-arrow-down",
+    "text": "Since last month"
+  },
+  {
+    "id": 3,
+    "title": "Task Progress",
+    "number": "75.5%",
+    "progressValue": 75
+  },
+  {
+    "id": 4,
+    "title": "Total Profit",
+    "number": "$15k"
+  }
+]
